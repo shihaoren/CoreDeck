@@ -59,4 +59,6 @@ void setup() {
 void loop() {
      Lvgl_Loop();
     vTaskDelay(pdMS_TO_TICKS(5));
-    S
+    Serial.println("Loop");
+}
+
