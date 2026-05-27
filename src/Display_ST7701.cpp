@@ -331,7 +331,7 @@ void ST7701_Init()
         .hsync_idle_low = 0,  /*!< The hsync signal is low in IDLE state */
         .vsync_idle_low = 0,  /*!< The vsync signal is low in IDLE state */
         .de_idle_high = 0,    /*!< The de signal is high in IDLE state */
-        .pclk_active_neg = false,
+        .pclk_active_neg = true,
         .pclk_idle_high = 0,  /*!< The PCLK stays at high level in IDLE phase */
       },
     },

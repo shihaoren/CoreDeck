@@ -35,7 +35,7 @@
 #define ESP_PANEL_LCD_COLOR_BITS                  (16)
 #define ESP_PANEL_LCD_RGB_PIXEL_BITS              (16)    // 24 | 16
 #define ESP_PANEL_LCD_RGB_DATA_WIDTH              (16)
-#define ESP_PANEL_LCD_RGB_TIMING_FREQ_HZ          (16 * 1000 * 1000)
+#define ESP_PANEL_LCD_RGB_TIMING_FREQ_HZ          (12 * 1000 * 1000)  // 可改成16 * 1000 * 1000，但需要保证时序参数的正确性，否则可能会出现屏幕闪烁等问题
 #define ESP_PANEL_LCD_RGB_TIMING_HPW              (8)
 #define ESP_PANEL_LCD_RGB_TIMING_HBP              (10)
 #define ESP_PANEL_LCD_RGB_TIMING_HFP              (50)
